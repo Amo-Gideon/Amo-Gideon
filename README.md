@@ -79,8 +79,8 @@ Researching class-adaptive optimization strategies for long-tailed visual recogn
 
 - 🌐 **Portfolio:** [amo-gideon.github.io](https://amo-gideon.github.io/)
 - 💻 **GitHub:** [Amo-Gideon](https://github.com/Amo-Gideon)
-- 💼 **LinkedIn:** [Add your LinkedIn profile URL]
-- ✉️ **Email:** [Add your professional email]
+- 💼 **LinkedIn:** [(https://www.linkedin.com/in/gideon-appau-022312212/)L]
+- ✉️ **Email:** [gideonamoappau@gmail.com]
 
 ---
 
